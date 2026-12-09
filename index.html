@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#102943">
+  <title>安苒智能 · 增长测算器</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: #f6f8fa; color: #102943; font: 14px/1.5 system-ui, sans-serif; }
+    header { flex: none; display: flex; gap: 12px; justify-content: space-between; align-items: center; padding: 5px max(12px, env(safe-area-inset-right)) 5px max(12px, env(safe-area-inset-left)); background: #edf3f5; border-bottom: 1px solid #dbe4e8; }
+    a { color: #125b63; text-underline-offset: 3px; }
+    p { margin: auto; padding: 24px; }
+    iframe { width: 100%; flex: 1; min-height: 0; border: 0; background: white; }
+    [hidden] { display: none; }
+  </style>
+  <script src="./launch.js" defer></script>
+</head>
+<body>
+  <header hidden><span id="status" role="status">正在准备离线使用…</span><a id="save" download="安苒增长测算器.html">保存离线文件</a></header>
+  <p id="notice" role="status">正在打开测算器…</p>
+  <iframe hidden title="口腔集团私域增长测算器" sandbox="allow-scripts allow-downloads"></iframe>
+</body>
+</html>
