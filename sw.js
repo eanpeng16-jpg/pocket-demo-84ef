@@ -1,5 +1,5 @@
 const prefix = 'anran-demo:' + self.registration.scope + ':';
-const cacheName = prefix + '38ee9a0a-v1';
+const cacheName = prefix + '38ee9a0a-v2';
 const files = ['index.html', 'launch.js', 'report.38ee9a0a.bin'].map(file => new URL(file, self.registration.scope).href);
 const entry = files[0];
 
